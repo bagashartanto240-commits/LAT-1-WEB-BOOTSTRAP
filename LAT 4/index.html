@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fraddel and Sweets</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+    
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #FFE5EC, #FFF0F5);
+            overflow-x: hidden;
+        }
+
+        .section-title {
+            text-align: center;
+            font-weight: 700;
+            font-size: 34px;
+            color: #d14b72;
+            margin-bottom: 40px;
+            letter-spacing: 0.5px;
+           
+        }
+
+        .brand-text {
+            font-family: 'Pacifico', cursive;
+            font-size: 34px;
+            color: #ff6f91;
+            letter-spacing: 1px;
+            text-shadow: 0px 3px 6px rgba(255, 140, 160, 0.25);
+        }
+
+        .sweet-bg {
+            background: #FDE2E4 !important;
+            backdrop-filter: blur(6px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            padding: 10px 0;
+        }
+
+        .sweet-link {
+            font-weight: 600;
+            color: #5e405b !important;
+            transition: 0.35s ease;
+            padding: 8px 16px;
+            border-radius: 14px;
+            font-size: 17px;
+            letter-spacing: 0.4px;
+        }
+
+        .sweet-link:hover {
+            color: #ff6f91 !important;
+            background-color: #ffe6eb;
+            transform: translateY(-3px) scale(1.1);
+            box-shadow: 0 4px 10px rgba(255, 160, 190, 0.35);
+        }
+
+        .carousel-item {
+            transition: transform 1.4s ease, opacity 1.4s ease;
+        }
+
+        .sweet-img {
+            filter: brightness(0.98);
+            border-radius: 12px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+            transition: 0.4s ease;
+        }
+        .sweet-img:hover {
+            transform: scale(1.03);
+            filter: brightness(1.02);
+        }
+
+ 
+        #services {
+            padding: 60px 0;
+        }
+
+        .service-card {
+            background: #fff;
+            border-radius: 18px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 6px 16px rgba(255, 150, 160, 0.25);
+            transition: 0.35s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(255, 150, 160, 0.35);
+        }
+
+        .service-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 16px;
+            object-fit: cover;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .service-title {
+            font-size: 22px;
+            font-weight: 600;
+            margin-top: 15px;
+            color: #d14b72;
+        }
+
+        .service-text {
+            font-size: 15px;
+            color: #5a4a4a;
+            margin-top: 8px;
+        }
+        #about {
+            padding: 60px 0;
+            background: #fff0f5;
+            border-radius: 20px;
+            margin: 40px auto;
+            box-shadow: 0 6px 20px rgba(255, 150, 160, 0.2);
+        }
+        .contact-section {
+            background: #EAF9E8;
+            padding: 70px 20px;
+        }
+
+        .contact-card {
+            max-width: 650px;
+            margin: auto;
+            background: #ffffff;
+            border-radius: 25px;
+            padding: 35px;
+            box-shadow: 0 10px 25px rgba(150, 200, 150, 0.25);
+        }
+
+       
+        .sweet-input, .sweet-textarea {
+            border-radius: 15px !important;
+            border: 2px solid #f0e8e8 !important;
+            padding: 12px 16px !important;
+            font-size: 15px;
+            transition: 0.3s ease;
+        }
+
+        .sweet-input:focus, .sweet-textarea:focus {
+            border-color: #a7d8a6 !important;
+            box-shadow: 0 0 8px rgba(130, 180, 130, 0.4) !important;
+        }
+
+ 
+        .sweet-btn {
+            background: #4fa94f;
+            color: white;
+            font-weight: 600;
+            border-radius: 12px;
+            padding: 10px 30px;
+            transition: 0.3s ease;
+        }
+
+        .sweet-btn:hover {
+            background: #3d923d;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(80, 150, 80, 0.3);
+        }
+    </style>
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg sweet-bg">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+            <img src="asset/img/9.jpg" width="65" height="65"
+                 class="rounded-circle border me-2 logo-bounce-smooth">
+            <span class="brand-text">Fraddel and Sweets</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+       <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link sweet-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link sweet-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link sweet-link" href="#about">About Us</a></li>
+        <li class="nav-item"><a class="nav-link sweet-link" href="#contact">Contact Us</a></li>
+    </ul>
+</div>
+    </div>
+</nav>
+<section id="home"></section>
+
+<div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+    <div class="carousel-inner">
+
+
+        <div class="carousel-item active">
+            <img src="asset/img/7.jpg" class="d-block w-100 sweet-img">
+            <div class="carousel-caption custom-caption">
+                <h2 class="title">Strawberry Glaze Dome</h2>
+                <p class="subtitle">Desserts designed to delight.</p>
+            </div>
+        </div>
+
+
+        <div class="carousel-item">
+            <img src="asset/img/13.jpeg" class="d-block w-100 sweet-img">
+            <div class="carousel-caption custom-caption">
+                <h2 class="title">Velvet Bloom Cake</h2>
+                <p class="subtitle">Desserts designed to delight.</p>
+            </div>
+        </div>
+
+  
+        <div class="carousel-item">
+            <img src="asset/img/2.jpg" class="d-block w-100 sweet-img">
+            <div class="carousel-caption custom-caption">
+                <h2 class="title">Milky Dream Layer</h2>
+                <p class="subtitle">Desserts designed to delight.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<section id="services" class="container">
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="service-card">
+                <img src="asset/img/14.webp" class="service-img">
+                <h3 class="service-title">Kue Custom</h3>
+                <p class="service-text">Bisa request tema, warna, ukuran, dan dekorasi sesuai keinginan.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="service-card">
+                <img src="asset/img/1.jpg" class="service-img">
+                <h3 class="service-title">Kue Pernikahan</h3>
+                <p class="service-text">Wedding cake berlayer dengan dekorasi mewah.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="service-card">
+                <img src="asset/img/8.jpg" class="service-img">
+                <h3 class="service-title">Kue Ulang Tahun</h3>
+                <p class="service-text">Kue karakter, aesthetic, elegan, dan premium.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="about" class="container my-5">
+    <h2 class="section-title">About Us</h2>
+
+    <div class="row align-items-center">
+        <div class="col-md-5 mb-4 mb-md-0">
+            <img src="asset/img/11.jpg" class="img-fluid rounded-4 shadow-sm">
+        </div>
+
+        <div class="col-md-7">
+            <p>
+               "At Fraddel and Sweets, we craft exquisite cakes and desserts using only the finest ingredients. Every creation is carefully designed with premium chocolate, real butter, high-quality flour, and fresh fruits.
+We believe that a cake is more than just a dessert — it is a centerpiece of celebration, a symbol of love, and a moment to be remembered. That is why each of our products is thoughtfully developed with precision, creativity, and heartfelt passion.
+From elegant birthday cakes to luxurious wedding masterpieces, our team is dedicated to delivering flavors that delight and designs that captivate. We combine artistic craftsmanship with modern baking techniques to ensure every detail feels special, beautiful, and meaningful.
+At Fraddel and Sweets, we dont just bake cakes; we create sweet experiences that bring joy, warmth, and unforgettable moments to every customer."
+        </div>
+    </div>
+</section>
+<section id="contact" class="contact-section">
+    <h2 class="section-title">Contact Us</h2>
+
+    <div class="contact-card">
+
+        <form>
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <input type="text" class="form-control sweet-input" placeholder="Nama">
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <input type="email" class="form-control sweet-input" placeholder="Email">
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <textarea class="form-control sweet-textarea" rows="4" placeholder="Pesan Kamu..."></textarea>
+            </div>
+
+            <button type="submit" class="btn sweet-btn">Kirim</button>
+        </form>
+        </section>
+<footer class="sweet-footer text-center">
+    <div class="container">
+
+        <h3 class="footer-brand">Fraddel and Sweets</h3>
+
+        <p class="footer-desc">
+            “Where every cake is crafted with elegance, sweetness, and a touch of dreamy magic.”
+        </p>
+        <p class="footer-copy">
+            © 2025 Fraddel and Sweets • All Rights Reserved
+        </p>
+
+    </div>
+</footer>
+    </div>
+    <nav class="navbar navbar-expand-lg sweet-bg navbar-light fixed-top">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="asset/img/9.jpg"
+                     width="65" height="65"
+                     class="rounded-circle border me-2 logo-bounce-smooth">
+                <span class="brand-text">Fraddel and Sweets</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link sweet-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link sweet-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link sweet-link" href="#about">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link sweet-link" href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </nav> 
+</section>
+</body>
+</html>
